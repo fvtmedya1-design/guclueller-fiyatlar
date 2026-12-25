@@ -1,9 +1,9 @@
 name: Haftalık fiyat güncellemesi
 
+# Not: Kaynak siteler GitHub sunucularından gelen bağlantıları kabul etmediği için
+# otomatik zamanlama kapalı. Haftalık güncelleme Claude oturumundan yapılıyor.
+# Bu iş yalnızca elle çalıştırılabilir (Actions > Run workflow).
 on:
-  schedule:
-    # Her cuma 07:17 UTC (Türkiye saatiyle 10:17)
-    - cron: "17 7 * * 5"
   workflow_dispatch: {}
 
 permissions:
