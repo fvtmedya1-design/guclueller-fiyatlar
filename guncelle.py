@@ -211,6 +211,23 @@ def main():
         json.dump(sonuc, f, ensure_ascii=False, indent=2)
         f.write("\n")
     print(f"{DOSYA} güncellendi.")
+    gecmis_ekle(sonuc)
+
+
+def gecmis_ekle(sonuc, dosya="gecmis.json", en_fazla=156):
+    """Haftalık fiyatları grafik için geçmiş dosyasına ekler (aynı gün varsa günceller)."""
+    try:
+        g = json.load(open(dosya, encoding="utf-8"))
+    except Exception:
+        g = {"currency": "TRY", "unit": "kg", "note": "Haftalık referans fiyat geçmişi (min, max). Teklif değildir.", "points": []}
+    nokta = {"date": sonuc["checkedOn"], "ranges": {k: [v["min"], v["max"]] for k, v in sonuc["ranges"].items()}}
+    g["points"] = [p for p in g["points"] if p["date"] != nokta["date"]] + [nokta]
+    g["points"].sort(key=lambda p: p["date"])
+    g["points"] = g["points"][-en_fazla:]
+    with open(dosya, "w", encoding="utf-8") as f:
+        json.dump(g, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(f"{dosya}: {len(g['points'])} haftalık kayıt.")
 
 
 if __name__ == "__main__":

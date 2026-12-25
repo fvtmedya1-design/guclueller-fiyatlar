@@ -3,6 +3,7 @@
 Bu depo, gucluellergeridonusum.com sitesindeki **hurda fiyatları** bölümünün veri kaynağıdır.
 
 - `hurda-referans.json` – Sitenin okuduğu fiyat dosyası.
+- `gecmis.json` – Haftalık fiyat geçmişi (sitedeki fiyat grafiği bunu kullanır).
 - `guncelle.py` – Kaynak sitelerdeki yayımlanmış kilo fiyatlarını okuyup dosyayı yeniden yazan program.
 - `.github/workflows/haftalik-guncelleme.yml` – Programı elle çalıştırmak için (kaynak siteler GitHub sunucularını engellediğinden otomatik zamanlama kapalı).
 

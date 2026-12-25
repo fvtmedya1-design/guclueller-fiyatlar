@@ -1,0 +1,301 @@
+{
+ "currency": "TRY",
+ "unit": "kg",
+ "note": "Haftalık referans fiyat geçmişi (min, max). Teklif değildir.",
+ "points": [
+  {
+   "date": "2026-12-21",
+   "ranges": {
+    "bakir": [
+     540.6,
+     640.44
+    ],
+    "bakir-soyma": [
+     640.44,
+     640.44
+    ],
+    "bakir-lama": [
+     622.2,
+     622.2
+    ],
+    "bakir-boru": [
+     601.8,
+     601.8
+    ],
+    "bakir-yanik": [
+     540.6,
+     540.6
+    ],
+    "bakir-kirkar": [
+     578.88,
+     578.88
+    ],
+    "bakir-talas": [
+     578.88,
+     578.88
+    ],
+    "demir": [
+     13.81,
+     19.91
+    ],
+    "demir-dkp": [
+     19.91,
+     19.91
+    ],
+    "demir-ekstra": [
+     18.53,
+     18.53
+    ],
+    "demir-dokum": [
+     15.62,
+     15.62
+    ],
+    "demir-talas": [
+     15.35,
+     15.35
+    ],
+    "aluminyum": [
+     96.91,
+     161.35
+    ],
+    "aluminyum-tel": [
+     157.68,
+     157.68
+    ],
+    "aluminyum-profil": [
+     148.0,
+     148.0
+    ],
+    "aluminyum-boyali": [
+     121.01,
+     121.01
+    ],
+    "aluminyum-jant": [
+     161.35,
+     161.35
+    ],
+    "aluminyum-talas": [
+     97.08,
+     97.08
+    ],
+    "kablo": [
+     294.73,
+     559.57
+    ],
+    "kablo-tek": [
+     559.57,
+     559.57
+    ],
+    "kablo-nya": [
+     421.89,
+     421.89
+    ],
+    "kablo-ttr": [
+     294.73,
+     294.73
+    ],
+    "kablo-enerji": [
+     440.39,
+     440.39
+    ],
+    "kablo-karisik": [
+     400.68,
+     400.68
+    ],
+    "pirinc": [
+     326.75,
+     390.9
+    ],
+    "pirinc-sari": [
+     390.9,
+     390.9
+    ],
+    "pirinc-arais": [
+     387.64,
+     387.64
+    ],
+    "pirinc-musluk": [
+     326.75,
+     326.75
+    ],
+    "pirinc-radyator": [
+     345.6,
+     345.6
+    ],
+    "pirinc-talas": [
+     367.37,
+     367.37
+    ],
+    "paslanmaz": [
+     54.12,
+     122.91
+    ],
+    "paslanmaz-304": [
+     71.56,
+     71.56
+    ],
+    "paslanmaz-316": [
+     122.91,
+     122.91
+    ],
+    "paslanmaz-karisik": [
+     54.12,
+     54.12
+    ],
+    "paslanmaz-talas": [
+     71.58,
+     71.58
+    ]
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "ranges": {
+    "bakir-soyma": [
+     638.28,
+     650.1
+    ],
+    "bakir-lama": [
+     622.2,
+     638.28
+    ],
+    "bakir-boru": [
+     601.8,
+     635.8
+    ],
+    "bakir-yanik": [
+     540.6,
+     586.3
+    ],
+    "bakir-kirkar": [
+     575.64,
+     586.3
+    ],
+    "bakir-talas": [
+     575.64,
+     586.3
+    ],
+    "demir-dkp": [
+     19.55,
+     19.91
+    ],
+    "demir-ekstra": [
+     18.53,
+     19.93
+    ],
+    "demir-karisik": [
+     13.81,
+     15.84
+    ],
+    "demir-dokum": [
+     15.62,
+     15.62
+    ],
+    "demir-talas": [
+     15.35,
+     15.35
+    ],
+    "aluminyum-tel": [
+     146.88,
+     146.88
+    ],
+    "aluminyum-profil": [
+     129.6,
+     148.0
+    ],
+    "aluminyum-boyali": [
+     112.35,
+     122.04
+    ],
+    "aluminyum-jant": [
+     132.84,
+     161.35
+    ],
+    "aluminyum-talas": [
+     88.56,
+     97.08
+    ],
+    "kablo-tek": [
+     392.04,
+     569.77
+    ],
+    "kablo-nya": [
+     419.58,
+     419.58
+    ],
+    "kablo-ttr": [
+     293.12,
+     293.12
+    ],
+    "kablo-enerji": [
+     437.98,
+     437.98
+    ],
+    "kablo-karisik": [
+     340.65,
+     400.68
+    ],
+    "pirinc-sari": [
+     345.6,
+     390.9
+    ],
+    "pirinc-arais": [
+     387.64,
+     426.6
+    ],
+    "pirinc-musluk": [
+     313.91,
+     326.75
+    ],
+    "pirinc-radyator": [
+     345.6,
+     345.6
+    ],
+    "pirinc-talas": [
+     345.6,
+     367.37
+    ],
+    "paslanmaz-304": [
+     66.42,
+     71.56
+    ],
+    "paslanmaz-316": [
+     122.91,
+     132.55
+    ],
+    "paslanmaz-karisik": [
+     53.55,
+     54.12
+    ],
+    "paslanmaz-talas": [
+     50.76,
+     71.58
+    ],
+    "bakir": [
+     540.6,
+     650.1
+    ],
+    "demir": [
+     13.81,
+     19.93
+    ],
+    "aluminyum": [
+     88.56,
+     161.35
+    ],
+    "kablo": [
+     293.12,
+     569.77
+    ],
+    "pirinc": [
+     313.91,
+     426.6
+    ],
+    "paslanmaz": [
+     50.76,
+     132.55
+    ]
+   }
+  }
+ ]
+}
