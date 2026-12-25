@@ -1,0 +1,32 @@
+name: Haftalık fiyat güncellemesi
+
+on:
+  schedule:
+    # Her cuma 07:17 UTC (Türkiye saatiyle 10:17)
+    - cron: "17 7 * * 5"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fiyatları topla
+        run: python3 guncelle.py
+      - name: Değişiklik varsa kaydet
+        run: |
+          if git diff --quiet -- hurda-referans.json; then
+            echo "Fiyatlarda değişiklik yok."
+            exit 0
+          fi
+          git config user.name "fiyat-botu"
+          git config user.email "fiyat-botu@users.noreply.github.com"
+          git add hurda-referans.json
+          git commit -m "Haftalık fiyat güncellemesi: $(date -u +%Y-%m-%d)"
+          git push

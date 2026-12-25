@@ -1,0 +1,323 @@
+{
+  "currency": "TRY",
+  "unit": "kg",
+  "status": "verified",
+  "source": "Hurda Borsası (harici referans)",
+  "sourceUrl": "https://hurdaborsasi.org/hurda-fiyatlari/",
+  "asOf": "2026-12-24T19:03:00+03:00",
+  "method": "Kaynak sitelerde yayımlanmış, eşleşen hurda kalemlerinin kilo fiyatı referanslarıdır; grup aralıkları alt kalemlerden hesaplanır. Teklif değildir. Haftalık otomatik güncellenir.",
+  "sources": {
+    "hurdaborsasi": {
+      "name": "Hurda Borsası",
+      "url": "https://hurdaborsasi.org/hurda-fiyatlari/",
+      "asOf": "2026-12-25T18:03:00+03:00",
+      "dateLabel": "25 Ara 2026"
+    },
+    "hurdacifirmasi": {
+      "name": "Hurdacı Firması",
+      "url": "https://www.hurdacifirmasi.tr/hurda-fiyatlari/",
+      "asOf": "2026-12-25T00:00:00+03:00",
+      "dateLabel": "25 Ara 2026"
+    },
+    "ozbatuhan": {
+      "name": "Öz Batuhan",
+      "url": "https://www.ozbatuhangrup.com.tr/hurda-fiyatlari/",
+      "asOf": "2026-12-24T19:03:00+03:00",
+      "dateLabel": "24 Ara 2026"
+    }
+  },
+  "ranges": {
+    "bakir-soyma": {
+      "min": 638.28,
+      "max": 650.1,
+      "sourceIds": [
+        "ozbatuhan",
+        "hurdacifirmasi"
+      ]
+    },
+    "bakir-lama": {
+      "min": 622.2,
+      "max": 638.28,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan"
+      ]
+    },
+    "bakir-boru": {
+      "min": 601.8,
+      "max": 635.8,
+      "sourceIds": [
+        "hurdaborsasi",
+        "hurdacifirmasi"
+      ]
+    },
+    "bakir-yanik": {
+      "min": 540.6,
+      "max": 586.3,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan",
+        "hurdacifirmasi"
+      ]
+    },
+    "bakir-kirkar": {
+      "min": 575.64,
+      "max": 586.3,
+      "sourceIds": [
+        "ozbatuhan",
+        "hurdacifirmasi"
+      ]
+    },
+    "bakir-talas": {
+      "min": 575.64,
+      "max": 586.3,
+      "sourceIds": [
+        "ozbatuhan",
+        "hurdacifirmasi"
+      ]
+    },
+    "demir-dkp": {
+      "min": 19.55,
+      "max": 19.91,
+      "sourceIds": [
+        "ozbatuhan",
+        "hurdacifirmasi"
+      ]
+    },
+    "demir-ekstra": {
+      "min": 18.53,
+      "max": 19.93,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan"
+      ]
+    },
+    "demir-karisik": {
+      "min": 13.81,
+      "max": 15.84,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan",
+        "hurdacifirmasi"
+      ]
+    },
+    "demir-dokum": {
+      "min": 15.62,
+      "max": 15.62,
+      "sourceIds": [
+        "hurdacifirmasi"
+      ]
+    },
+    "demir-talas": {
+      "min": 15.35,
+      "max": 15.35,
+      "sourceIds": [
+        "hurdacifirmasi"
+      ]
+    },
+    "aluminyum-tel": {
+      "min": 146.88,
+      "max": 146.88,
+      "sourceIds": [
+        "ozbatuhan"
+      ]
+    },
+    "aluminyum-profil": {
+      "min": 129.6,
+      "max": 148.0,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan",
+        "hurdacifirmasi"
+      ]
+    },
+    "aluminyum-boyali": {
+      "min": 112.35,
+      "max": 122.04,
+      "sourceIds": [
+        "ozbatuhan"
+      ]
+    },
+    "aluminyum-jant": {
+      "min": 132.84,
+      "max": 161.35,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan",
+        "hurdacifirmasi"
+      ]
+    },
+    "aluminyum-talas": {
+      "min": 88.56,
+      "max": 97.08,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan",
+        "hurdacifirmasi"
+      ]
+    },
+    "kablo-tek": {
+      "min": 392.04,
+      "max": 569.77,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan"
+      ]
+    },
+    "kablo-nya": {
+      "min": 419.58,
+      "max": 419.58,
+      "sourceIds": [
+        "ozbatuhan"
+      ]
+    },
+    "kablo-ttr": {
+      "min": 293.12,
+      "max": 293.12,
+      "sourceIds": [
+        "ozbatuhan"
+      ]
+    },
+    "kablo-enerji": {
+      "min": 437.98,
+      "max": 437.98,
+      "sourceIds": [
+        "ozbatuhan"
+      ]
+    },
+    "kablo-karisik": {
+      "min": 340.65,
+      "max": 400.68,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan"
+      ]
+    },
+    "pirinc-sari": {
+      "min": 345.6,
+      "max": 390.9,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan"
+      ]
+    },
+    "pirinc-arais": {
+      "min": 387.64,
+      "max": 426.6,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan"
+      ]
+    },
+    "pirinc-musluk": {
+      "min": 313.91,
+      "max": 326.75,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan"
+      ]
+    },
+    "pirinc-radyator": {
+      "min": 345.6,
+      "max": 345.6,
+      "sourceIds": [
+        "ozbatuhan"
+      ]
+    },
+    "pirinc-talas": {
+      "min": 345.6,
+      "max": 367.37,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan"
+      ]
+    },
+    "paslanmaz-304": {
+      "min": 66.42,
+      "max": 71.56,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan",
+        "hurdacifirmasi"
+      ]
+    },
+    "paslanmaz-316": {
+      "min": 122.91,
+      "max": 132.55,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan",
+        "hurdacifirmasi"
+      ]
+    },
+    "paslanmaz-karisik": {
+      "min": 53.55,
+      "max": 54.12,
+      "sourceIds": [
+        "ozbatuhan",
+        "hurdacifirmasi"
+      ]
+    },
+    "paslanmaz-talas": {
+      "min": 50.76,
+      "max": 71.58,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan"
+      ]
+    },
+    "bakir": {
+      "min": 540.6,
+      "max": 650.1,
+      "sourceIds": [
+        "ozbatuhan",
+        "hurdacifirmasi",
+        "hurdaborsasi"
+      ]
+    },
+    "demir": {
+      "min": 13.81,
+      "max": 19.93,
+      "sourceIds": [
+        "ozbatuhan",
+        "hurdacifirmasi",
+        "hurdaborsasi"
+      ]
+    },
+    "aluminyum": {
+      "min": 88.56,
+      "max": 161.35,
+      "sourceIds": [
+        "ozbatuhan",
+        "hurdaborsasi",
+        "hurdacifirmasi"
+      ]
+    },
+    "kablo": {
+      "min": 293.12,
+      "max": 569.77,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan"
+      ]
+    },
+    "pirinc": {
+      "min": 313.91,
+      "max": 426.6,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan"
+      ]
+    },
+    "paslanmaz": {
+      "min": 50.76,
+      "max": 132.55,
+      "sourceIds": [
+        "hurdaborsasi",
+        "ozbatuhan",
+        "hurdacifirmasi"
+      ]
+    }
+  },
+  "checkedOn": "2026-12-25"
+}
